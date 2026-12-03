@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="Patel Jaimin's LeetCode and Codeforces competitive programming statistics.">
+
+    <title>Coding Profiles | Patel Jaimin</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-inner">
+            <div class="loader-mark"></div>
+            <div class="loader-title">PATEL JAIMIN</div>
+            <div class="loader-sub">LOADING CODING PROFILES...</div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="topbar">
+        <nav class="wrap nav">
+
+            <a class="logo" href="index.html">
+                PJ<span>.</span>
+            </a>
+
+            <div class="navlinks" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="achievements.html">Achievements</a>
+                <a class="active" href="coding-profiles.html">Coding Profiles</a>
+                <a href="index.html#about">About</a>
+            </div>
+
+            <a class="nav-cta">
+              <!-- href="mailto:jaiminp1616@gmail.com"> -->
+                Let's connect ↗
+            </a>
+
+            <button
+                class="menu"
+                id="menuBtn"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                Menu
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Hero Section -->
+        <section class="page-hero">
+
+            <div class="wrap">
+
+                <div class="eyebrow">
+                    <span class="pulse"></span>
+                    Competitive programming · Problem solving
+                </div>
+
+                <h1>
+                    Coding <span class="gradient">Profiles.</span>
+                </h1>
+
+                <p>
+                    My problem-solving journey across LeetCode
+                    and Codeforces. Statistics are fetched from
+                    public profile APIs when available.
+                </p>
+
+                <!-- Profile Refresh -->
+                <div class="profile-refresh">
+
+                    <span id="lastUpdated" class="muted-note">
+                        Connecting to public profile data…
+                    </span>
+
+                    <button
+                        class="btn secondary"
+                        id="refreshProfiles"
+                        type="button">
+                        ↻ Refresh stats
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Coding Profiles Section -->
+        <section class="coding-section">
+
+            <div class="wrap">
+
+                <div class="coding-grid">
+
+                    <!-- LeetCode Profile Card -->
+                    <article class="profile-card">
+
+                        <div class="profile-card-head">
+
+                            <div class="platform">
+
+                                <span class="platform-icon lc-icon">
+                                    LC
+                                </span>
+
+                                <div>
+                                    <h2>LeetCode</h2>
+
+                                    <a
+                                        href="https://leetcode.com/u/PATELJAIMIN1616/"
+                                        target="_blank"
+                                        rel="noreferrer">
+                                        @PATELJAIMIN1616 ↗
+                                    </a>
+                                </div>
+
+                            </div>
+
+                            <span class="live-dot">
+                                PUBLIC PROFILE
+                            </span>
+
+                        </div>
+
+                        <!-- LeetCode Main Statistics -->
+                        <div class="lc-main">
+
+                            <div
+                                class="progress-ring"
+                                id="lcRing"
+                                style="--progress:0">
+
+                                <div class="ring-center">
+                                    <strong id="lcSolved">—</strong>
+                                    <span>solved</span>
+                                </div>
+
+                            </div>
+
+                            <div class="lc-summary">
+
+                                <div class="stat-label">
+                                    Problems solved
+                                </div>
+
+                                <div class="big-stat">
+                                    <span id="lcSolvedText">—</span>
+                                    <small>
+                                        / <span id="lcTotal">—</span>
+                                    </small>
+                                </div>
+
+                                <div class="stat-label">
+                                    Global rank
+                                </div>
+
+                                <div class="mid-stat" id="lcRank">
+                                    —
+                                </div>
+
+                                <div class="stat-label">
+                                    Contest rating
+                                </div>
+
+                                <div class="mid-stat" id="lcRating">
+                                    —
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- LeetCode Difficulty Statistics -->
+                        <div class="difficulty-list">
+
+                            <div class="difficulty-row">
+                                <span>Easy</span>
+                                <div class="difficulty-track">
+                                    <i id="lcEasyBar"></i>
+                                </div>
+                                <b id="lcEasy">—</b>
+                            </div>
+
+                            <div class="difficulty-row">
+                                <span>Medium</span>
+                                <div class="difficulty-track">
+                                    <i id="lcMediumBar"></i>
+                                </div>
+                                <b id="lcMedium">—</b>
+                            </div>
+
+                            <div class="difficulty-row">
+                                <span>Hard</span>
+                                <div class="difficulty-track">
+                                    <i id="lcHardBar"></i>
+                                </div>
+                                <b id="lcHard">—</b>
+                            </div>
+
+                        </div>
+
+                        <p class="data-note" id="lcStatus">
+                            Loading LeetCode statistics…
+                        </p>
+
+                    </article>
+
+                    <!-- Codeforces Profile Card -->
+                    <article class="profile-card">
+
+                        <div class="profile-card-head">
+
+                            <div class="platform">
+
+                                <span class="platform-icon cf-icon">
+                                    CF
+                                </span>
+
+                                <div>
+                                    <h2>Codeforces</h2>
+
+                                    <a
+                                        href="https://codeforces.com/profile/pateljaimin1616"
+                                        target="_blank"
+                                        rel="noreferrer">
+                                        @pateljaimin1616 ↗
+                                    </a>
+                                </div>
+
+                            </div>
+
+                            <span class="live-dot">
+                                OFFICIAL API
+                            </span>
+
+                        </div>
+
+                        <!-- Codeforces Statistics -->
+                        <div class="cf-stats">
+
+                            <div>
+
+                                <div class="stat-label">
+                                    Current rating
+                                </div>
+
+                                <div class="big-stat" id="cfRating">
+                                    —
+                                </div>
+
+                                <span class="rank-pill" id="cfRank">
+                                    Loading rank…
+                                </span>
+
+                                <div
+                                    class="stat-label milestone"
+                                    id="cfMilestone">
+                                    Next milestone: Pupil · 1200
+                                </div>
+
+                            </div>
+
+                            <div>
+
+                                <div class="stat-label">
+                                    Problems solved
+                                </div>
+
+                                <div class="big-stat" id="cfSolved">
+                                    —
+                                </div>
+
+                                <div class="stat-label">
+                                    Max rating
+                                </div>
+
+                                <div class="mid-stat" id="cfMaxRating">
+                                    —
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Codeforces Rating History -->
+                        <div class="chart-head">
+                            <span>Rating history</span>
+                            <span id="cfContests">— contests</span>
+                        </div>
+
+                        <div class="rating-chart" id="cfChart">
+                            <div class="chart-placeholder">
+                                Loading rating history…
+                            </div>
+                        </div>
+
+                        <p class="data-note" id="cfStatus">
+                            Loading Codeforces statistics…
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <!-- Submission Activity Section -->
+                <div class="profile-card activity-card">
+
+                    <div class="profile-card-head activity-head">
+
+                        <div>
+
+                            <div class="kicker">
+                                Consistency matters
+                            </div>
+
+                            <h2>Submission activity</h2>
+
+                            <p class="muted-note">
+                                Track your coding activity across
+                                both platforms.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- LeetCode Activity -->
+                    <div class="activity-platform">
+
+                        <div class="chart-head">
+                            <span>LeetCode</span>
+                            <span>Last 12 months</span>
+                        </div>
+
+                        <!-- Activity Legend -->
+                        <div class="activity-legend">
+                            <span>Less</span>
+                            <i class="heat h0"></i>
+                            <i class="heat h1"></i>
+                            <i class="heat h2"></i>
+                            <i class="heat h3"></i>
+                            <i class="heat h4"></i>
+                            <span>More</span>
+                        </div>
+
+                        <!-- LeetCode Heatmap -->
+                        <div class="heatmap-wrap">
+
+                            <div
+                                class="heatmap-months"
+                                id="lcHeatMonths">
+                            </div>
+
+                            <div class="heatmap" id="lcHeatmap">
+                                <span class="muted-note">
+                                    Loading LeetCode activity...
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <p class="data-note" id="lcActivityStatus">
+                            Loading LeetCode submissions...
+                        </p>
+
+                    </div>
+
+                    <div class="activity-divider"></div>
+
+                    <!-- Codeforces Activity -->
+                    <div class="activity-platform">
+
+                        <div class="chart-head">
+                            <span>Codeforces</span>
+                            <span>Last 12 months</span>
+                        </div>
+
+                        <!-- Activity Legend -->
+                        <div class="activity-legend">
+                            <span>Less</span>
+                            <i class="heat h0"></i>
+                            <i class="heat h1"></i>
+                            <i class="heat h2"></i>
+                            <i class="heat h3"></i>
+                            <i class="heat h4"></i>
+                            <span>More</span>
+                        </div>
+
+                        <!-- Codeforces Heatmap -->
+                        <div class="heatmap-wrap">
+
+                            <div
+                                class="heatmap-months"
+                                id="heatMonths">
+                            </div>
+
+                            <div class="heatmap" id="cfHeatmap">
+                                <span class="muted-note">
+                                    Loading Codeforces activity...
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <p class="data-note" id="activityStatus">
+                            Loading Codeforces submissions...
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Profile Data Information -->
+                <div class="profile-footnote">
+
+                    <span>
+                        ↗ Stats are retrieved from public endpoints
+                        and may be temporarily unavailable due to
+                        API limits or CORS restrictions.
+                    </span>
+
+                    <span>
+                        Last checked:
+                        <b id="checkedAt">—</b>
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="wrap footer-inner">
+
+            <span>
+                © <span data-year></span>
+                Patel Jaimin · Built with curiosity.
+            </span>
+
+            <a href="index.html" style="color:var(--cyan)">
+                Back to home ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/site.js"></script>
+    <script src="assets/coding-profiles.js"></script>
+
+</body>
+</html>

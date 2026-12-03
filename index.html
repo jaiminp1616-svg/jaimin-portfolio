@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b12">
+    <meta name="description" content="Patel Jaimin — Aspiring Data Analyst & ML Engineer.">
+    <meta http-equiv="Content-Security-Policy"
+        content="
+        default-src 'self';
+        script-src 'self';
+        connect-src 'self'
+        https://alfa-leetcode-api.onrender.com
+        https://proxy.cors.dev
+        https://codeforces.com;
+        img-src 'self' data:;
+        style-src 'self' 'unsafe-inline';
+        object-src 'none';
+        base-uri 'self';
+        form-action 'self';
+        ">
+    <title>Home | Patel Jaimin</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-inner">
+            <div class="loader-mark"></div>
+            <div class="loader-title">PATEL JAIMIN</div>
+            <div class="loader-sub">LOADING PORTFOLIO...</div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="topbar">
+        <nav class="wrap nav">
+
+            <a class="logo" href="index.html">
+                PJ<span>.</span>
+            </a>
+
+            <div class="navlinks" id="navLinks">
+                <a class="active" href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="coding-profiles.html">Coding Profiles</a>
+                <a href="index.html#about">About</a>
+            </div>
+
+            <a class="nav-cta">
+                <!-- href="mailto:jaiminp1616@gmail.com"> -->
+                Let's connect ↗
+            </a>
+
+            <button class="menu" id="menuBtn"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                Menu
+            </button>
+
+        </nav>
+    </header>
+
+    <!-- Visitor Counter -->
+    <aside class="visitor" aria-label="Portfolio visitor count">
+
+        <div class="visitor-icon">◉</div>
+
+        <div>
+            <div class="visitor-label">Visitors</div>
+            <div class="visitor-count" data-visitor-count>...</div>
+            <small>all-time visits</small>
+        </div>
+
+    </aside>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="wrap hero" id="home">
+
+            <div>
+
+                <div class="eyebrow">
+                    <span class="pulse"></span>
+                    Curious mind · Data-driven approach
+                </div>
+
+                <h1>
+                    Hi, I'm<br>
+                    <span class="gradient">Patel Jaimin.</span>
+                </h1>
+
+                <p class="lead">
+                    Aspiring Data Analyst &amp; ML Engineer.
+                    I enjoy working with Python, exploring data,
+                    solving problems, and building practical
+                    machine learning projects.
+                </p>
+
+                <div class="actions">
+                    <a class="btn primary" href="projects.html">
+                        Explore my work ↗
+                    </a>
+
+                    <a class="btn secondary">
+                        <!-- href="mailto:jaiminp1616@gmail.com"> -->
+                        Contact me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="profile-area">
+                <div class="portrait">
+                    <div class="portrait-inner">
+
+                        <img
+                            src="C:\Users\PATEL JAIMIN\OneDrive\Pictures\krishna.jpg"
+                            alt="Professional portrait of Patel Jaimin"
+                            onerror="this.remove();this.parentElement.insertAdjacentHTML('beforeend','<span class=&quot;initials&quot;>PJ</span><span class=&quot;photo-hint&quot;>Add your photo as profile.jpg</span>')"
+                        >
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+
+            <div class="wrap">
+
+                <div class="section-head">
+                    <div class="kicker">About me</div>
+                    <h2>Curious mind. Data-driven approach.</h2>
+                </div>
+
+                <div class="grid2">
+
+                    <div class="panel">
+
+                        <p>
+                            I'm a Computer Science and Engineering
+                            student at Sardar Vallabhbhai National
+                            Institute of Technology (SVNIT), Surat.
+                            My interests include Data Analytics,
+                            Machine Learning, Python development,
+                            and problem solving.
+                        </p>
+
+                        <p>
+                            I like learning by building: turning
+                            concepts into projects, exploring
+                            datasets, and improving my technical
+                            skills one step at a time.
+                        </p>
+
+                        <a class="link"
+                            href="https://github.com/jaiminp1616-svg"
+                            target="_blank"
+                            rel="noreferrer">
+                            Explore my GitHub →
+                        </a>
+
+                    </div>
+
+                    <div class="facts">
+
+                        <div class="fact">
+                            <b>Education</b>
+                            <span>B.Tech, CSE · SVNIT</span>
+                        </div>
+
+                        <div class="fact">
+                            <b>Primary language</b>
+                            <span>Python</span>
+                        </div>
+
+                        <div class="fact">
+                            <b>Focus areas</b>
+                            <span>Data &amp; ML</span>
+                        </div>
+
+                        <div class="fact">
+                            <b>Approach</b>
+                            <span>Learn by building</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Skills & Technologies Section -->
+        <section>
+
+            <div class="wrap">
+
+                <div class="section-head">
+                    <div class="kicker">My toolkit</div>
+                    <h2>Skills &amp; technologies</h2>
+
+                    <p class="intro">
+                        Tools and concepts I use while learning,
+                        analysing data, and building projects.
+                    </p>
+                </div>
+
+                <div class="skills">
+
+                    <div class="skill">
+                        <h3>Programming</h3>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <h3>Data analysis</h3>
+                        <div class="tags">
+                            <span class="tag">Pandas</span>
+                            <span class="tag">NumPy</span>
+                            <span class="tag">Excel</span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <h3>Visualization</h3>
+                        <div class="tags">
+                            <span class="tag">Matplotlib</span>
+                            <span class="tag">Seaborn</span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <h3>Machine learning</h3>
+                        <div class="tags">
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Model evaluation</span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <h3>Problem solving</h3>
+                        <div class="tags">
+                            <span class="tag">DSA</span>
+                            <span class="tag">Debugging</span>
+                            <span class="tag">CP</span>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <h3>Tools</h3>
+                        <div class="tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">Jupyter</span>
+                            <span class="tag">Streamlit</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section>
+
+            <div class="wrap">
+
+                <div class="section-head">
+                    <div class="kicker">Featured work</div>
+                    <h2>Building ideas into projects.</h2>
+
+                    <p class="intro">
+                        Explore selected work and follow my progress.
+                    </p>
+                </div>
+
+                <div class="cards">
+
+                    <!-- HeartBase Project -->
+                    <article class="card project-card">
+
+                        <div class="card-top">
+                            <div class="symbol">♥</div>
+                            <span class="micro">MACHINE LEARNING</span>
+                        </div>
+
+                        <h3>HeartBase</h3>
+
+                        <p>
+                            A heart disease prediction web app
+                            built with Python, machine learning,
+                            and Streamlit.
+                        </p>
+
+                        <div class="card-bottom">
+
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Scikit-learn</span>
+                                <span class="tag">Streamlit</span>
+                            </div>
+
+                            <a class="link"
+                                href="https://github.com/jaiminp1616-svg/HeartBase"
+                                target="_blank"
+                                rel="noreferrer">
+                                View on GitHub ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Upcoming Projects -->
+                    <article class="card project-card">
+
+                        <div class="card-top">
+                            <div class="symbol">⌁</div>
+                            <span class="micro">MORE COMING SOON</span>
+                        </div>
+
+                        <h3>More projects in progress</h3>
+
+                        <p>
+                            I'm continuing to build projects in
+                            data analytics and machine learning.
+                            New work will appear here as it is ready.
+                        </p>
+
+                        <div class="card-bottom">
+                            <a class="link" href="projects.html">
+                                See project page ↗
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="actions">
+
+                    <a class="btn secondary" href="projects.html">
+                        View all projects →
+                    </a>
+
+                    <a class="btn secondary" href="achievements.html">
+                        View achievements →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Education Section -->
+        <section>
+
+            <div class="wrap">
+
+                <div class="section-head">
+                    <div class="kicker">Education</div>
+                    <h2>Where I'm learning.</h2>
+                </div>
+
+                <div class="panel">
+
+                    <div class="timeline">
+
+                        <div class="timeline-item">
+                            <span class="date">CURRENT</span>
+
+                            <h3>
+                                B.Tech — Computer Science &amp; Engineering
+                            </h3>
+
+                            <p>
+                                Sardar Vallabhbhai National Institute
+                                of Technology (SVNIT), Surat
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="date">ONGOING</span>
+
+                            <h3>Data Analytics &amp; Machine Learning</h3>
+
+                            <p>
+                                Building skills in Python, SQL,
+                                data analysis, statistics, and
+                                practical ML workflows.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section>
+
+            <div class="wrap">
+
+                <div class="section-head">
+                    <div class="kicker">Connect</div>
+                    <h2>Let's build something meaningful.</h2>
+
+                    <p class="intro">
+                        Open to connecting with people working in
+                        data, machine learning, and software development.
+                    </p>
+                </div>
+
+                <div class="actions">
+
+                    <a class="btn primary">
+                        <!-- href="mailto:jaiminp1616@gmail.com"> -->
+                        Email me ↗
+                    </a>
+
+                    <a class="btn secondary"
+                        href="https://www.linkedin.com/in/pateljaimin1616"
+                        target="_blank"
+                        rel="noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                    <a class="btn secondary"
+                        href="https://github.com/jaiminp1616-svg"
+                        target="_blank"
+                        rel="noreferrer">
+                        GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="wrap footer-inner">
+
+            <span>
+                © <span data-year></span>
+                Patel Jaimin · Built with curiosity.
+            </span>
+
+            <a href="index.html" style="color:var(--cyan)">
+                Back to home ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/site.js"></script>
+
+</body>
+</html>
