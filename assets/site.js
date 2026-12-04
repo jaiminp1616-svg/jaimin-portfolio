@@ -37,36 +37,34 @@ document.querySelectorAll('[data-year]').forEach(el => {
 
   if (!output.length) return;
 
-  const namespace = 'jaimin-portfolio-CHANGE-ME';
-  const key = 'total-visitors';
-
-  if (namespace.includes('CHANGE-ME')) {
-    output.forEach(el => el.textContent = 'SETUP');
-    return;
-  }
+  const workerURL = 'https://jaimin-portfolio-counter.workers.dev/';
 
   try {
-    const url =
-      `https://api.counterapi.dev/v1/${encodeURIComponent(namespace)}/${encodeURIComponent(key)}/up`;
-
-    const response = await fetch(url, {
+    const response = await fetch(workerURL, {
       signal: AbortSignal.timeout(10000)
     });
 
     if (!response.ok) throw new Error('Counter unavailable');
 
-    const data = await response.json();
-    const count = data.count ?? data.value;
+    const result = await response.json();
+
+    const count =
+      result.data?.up_count ??
+      result.data?.count ??
+      result.data?.value ??
+      result.count ??
+      result.value;
 
     if (!Number.isSafeInteger(count) || count < 0) {
-      throw new Error('Unexpected counter response');
+      throw new Error('Invalid counter response');
     }
 
     output.forEach(el => {
       el.textContent = count.toLocaleString();
     });
 
-  } catch {
+  } catch (error) {
+    console.error('Visitor counter error:', error);
     output.forEach(el => {
       el.textContent = '—';
     });
