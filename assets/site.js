@@ -37,7 +37,7 @@ document.querySelectorAll('[data-year]').forEach(el => {
 
   if (!output.length) return;
 
-  const workerURL = 'https://jaimin-portfolio-counter.workers.dev/';
+  const workerURL = 'https://jaimin-portfolio-counter.jaiminp1616.workers.dev/';
 
   try {
     const response = await fetch(workerURL, {
