@@ -32,16 +32,25 @@ document.querySelectorAll('[data-year]').forEach(el => {
 });
 
 // ---------- Visitor counter ----------
+
+// ---------- Visitor counter ----------
 (async function visitorCounter() {
   const output = document.querySelectorAll('[data-visitor-count]');
 
   if (!output.length) return;
 
   const workerURL = 'https://jaimin-portfolio-counter.jaiminp1616.workers.dev/';
+  const sessionKey = 'portfolio_visitor_counted';
 
   try {
+    // Count this browser session only once
+    const alreadyCounted = sessionStorage.getItem(sessionKey);
+
     const response = await fetch(workerURL, {
-      signal: AbortSignal.timeout(10000)
+      signal: AbortSignal.timeout(10000),
+      headers: alreadyCounted
+        ? { 'X-Visitor-Counted': 'true' }
+        : {}
     });
 
     if (!response.ok) throw new Error('Counter unavailable');
@@ -58,6 +67,9 @@ document.querySelectorAll('[data-year]').forEach(el => {
     if (!Number.isSafeInteger(count) || count < 0) {
       throw new Error('Invalid counter response');
     }
+
+    // Mark session after successful response
+    sessionStorage.setItem(sessionKey, 'true');
 
     output.forEach(el => {
       el.textContent = count.toLocaleString();
