@@ -65,9 +65,3 @@ The counter increments when each page loads. For production, use a provider acco
    - Branch: `main`
    - Folder: `/ (root)`
 5. Save and wait for deployment.
-
-Your website should appear at:
-
-[**https://jaiminp1616-svg.github.io/**](https://jaiminp1616-svg.github.io/)
-
-
